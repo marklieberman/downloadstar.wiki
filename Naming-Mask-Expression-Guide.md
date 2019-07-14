@@ -34,6 +34,8 @@ ${height} | | Height of embedded image elements
 ${itemUrl[part]} | See URL parts below | Get parts of the URL for the item. | `${itemUrl[hostname]}`
 ${frameUrl[part]} | See URL parts below | Get parts of the URL for the frame in which the item was found. | `${frameUrl[hostname]}`
 ${tabUrl[part]} | See URL parts below | Get parts of the URL for the tab in which the item was found. | `${tabUrl[hostname]}`
+${tabTitle} | | Title of the document in the tab |
+${frameTitle} | | Title of the document in the frame |
 ${inum} | | An auto-incrementing number |
 ${date[format]} | [A moment.js date format](https://momentjs.com/docs/#/displaying/) | The current date | `${date[YYYY-MM]}`
 
@@ -56,3 +58,4 @@ lower | | Lowercase the input |
 upper | | Uppercase the input |
 split | needle, index | Split the input by string or regex and returns the part at index | `${text\|split:,:2}`
 replace | needle, replacement | Replace part of the input using string or regex. | `${text\|replace:/abc?/:def}`
+noFolder | input | Removes all forward slashes from input
