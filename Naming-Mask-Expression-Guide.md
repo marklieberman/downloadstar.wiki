@@ -26,6 +26,9 @@ Variable Name | Parameter | Description | Example
 ${fileext} | | The filename with an extension |
 ${file} | | The filename without an extension |
 ${ext} | | The extension of the file |
+${tag} | | Tag name of the DOM element |
+${id} | | ID attribute of the DOM element |
+${name} | | Name attribute of the DOM element |
 ${alt} | | Alt attribute of the DOM element |
 ${title} | | Title attribute of the DOM element |
 ${text} | | Text content near the DOM element |
